@@ -1,16 +1,17 @@
-## Hi there 👋
+- 👏 Hi, I'm @Saidat-tech
 
-<!--
-**saidat-tech/saidat-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- ☁️ AWS Certified Solutions Architect with a passion for building scalable and reliable cloud infrastructure.
 
-Here are some ideas to get you started:
+- 🔧 DevOps enthusiast focused on automation, CI/CD pipelines, containerization, and cloud-native solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🚀 Currently working on projects involving AWS, Docker, Kubernetes, Jenkins, and Terraform.
+
+- 💡 I enjoy turning complex infrastructure problems into simple, automated solutions.
+
+- 🌱 Always learning and improving my cloud and DevOps engineering skills.
+
+- 📬How to reach me - gajipj@yahoo.co.uk
+
+- 🙂 Pronoun: Her
+
+- ⚡ Fun fact: When I'm not building cloud infrastructure, I'm creating digital products and crafting ideas for multiple streams of income.
